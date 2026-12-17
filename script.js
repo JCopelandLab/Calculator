@@ -9,6 +9,9 @@ const mathOps = {
     },
     "subtraction": function(...nums){
         let minuends = [...nums];
+        return minuends.reduce((a, b)=>{
+            return a - b;
+        })
     },
     "multiplication": function(...nums){
         let factors = [...nums];
@@ -18,4 +21,5 @@ const mathOps = {
 }
 };
 
-console.log(mathOps["addition"](1, 2, 3, 100, -6));
+console.log(mathOps["addition"](2, 2));
+console.log(mathOps["subtraction"](2,2,2,-2));
