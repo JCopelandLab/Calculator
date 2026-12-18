@@ -1,4 +1,7 @@
-// making an object that contains all my mathmatical operators name: function
+// making an object that contains all basic mathmetical operators name: mathOps
+// caveats :
+
+
 
 const mathOps = {
     "addition": function(...nums){
@@ -31,3 +34,7 @@ console.log(mathOps["addition"](2, 2));
 console.log(mathOps["subtraction"](2,2,2,-2,-2));
 console.log(mathOps["multiplication"](2,8,2));
 console.log(mathOps["division"](8,2,2));
+
+
+//Do not edit below this line
+module.exports = mathOps;
