@@ -31,6 +31,7 @@ const mathOps = {
 };
 
 console.log(mathOps["addition"](2, 2));
+console.log(mathOps["subtraction"](-1, -2));
 console.log(mathOps["subtraction"](2,2,2,-2,-2));
 console.log(mathOps["multiplication"](2,8,2));
 console.log(mathOps["division"](8,2,2));
