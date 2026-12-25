@@ -1,8 +1,4 @@
 // making an object that contains all basic mathmetical operators name: mathOps
-// caveats :
-
-
-
 const mathOps = {
     "addition": function(...nums){
         let addends = [...nums];
@@ -19,7 +15,7 @@ const mathOps = {
     "multiplication": function(...nums){
         let factors = [...nums];
         return factors.reduce((a, b)=>{
-            return a * b;
+            return a * b + 0;
         })
     },
     "division": function(...nums){
@@ -30,11 +26,6 @@ const mathOps = {
 }
 };
 
-console.log(mathOps["addition"](2, 2));
-console.log(mathOps["subtraction"](-1, -2));
-console.log(mathOps["subtraction"](2,2,2,-2,-2));
-console.log(mathOps["multiplication"](2,8,2));
-console.log(mathOps["division"](8,2,2));
 
 
 //Do not edit below this line
